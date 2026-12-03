@@ -191,6 +191,7 @@ Services to securely store your Docker images.
 Daemonless command-line tools for inspecting, copying, and manipulating images in OCI/Docker registries.
 
 - [crane](https://github.com/google/go-containerregistry/tree/main/cmd/crane) - Lightweight CLI to manipulate registry images, from `go-containerregistry`.
+- [Docker Hub Container Registry MCP](https://github.com/theluckystrike/docker-hub-container-registry-mcp) - Query Docker Hub repositories, image tags, OCI digests, and namespace metadata over Model Context Protocol.
 - [go-containerregistry](https://github.com/google/go-containerregistry) - Go library and CLI tools (`crane`, `gcrane`, `registry`) for working with container registries.
 - [oras](https://github.com/oras-project/oras) - Push and pull arbitrary OCI artifacts to and from any OCI registry.
 - [regctl](https://github.com/regclient/regclient) - Daemonless registry client; copy, inspect, modify, and sign OCI images.
