@@ -489,6 +489,7 @@ Self-hosted CI engines, build accelerators, and hosted services that target Dock
 - [Lando](https://github.com/lando/lando) - Lando is for developers who want to quickly specify and painlessly spin up the services and tools needed to develop their projects.
 - [Laradock](https://github.com/laradock/laradock) - Full PHP development environment based on Docker, running Nginx/Apache, PHP, MySQL, Redis and more as swappable Compose services.
 - [uniget](https://github.com/uniget-org/cli) - Uni(versal)get, the installer and updater for container tools and beyond (formerly docker-setup).
+- [worktree-compose](https://github.com/mostafasudo/worktree-compose) - Run an isolated Docker Compose stack per git worktree, with its own ports, containers and volumes.
 - [Zsh-in-Docker](https://github.com/deluan/zsh-in-docker) - Install Zsh, Oh-My-Zsh and plugins inside a Docker container with one line!.
 
 ### Serverless
