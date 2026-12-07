@@ -166,6 +166,7 @@ Services to securely store your Docker images.
 - [Cloudsmith](https://cloudsmith.com/product/formats/docker-registry) - :yen: A fully managed package management SaaS, with first-class support for public and private Docker registries (and many others, incl. Helm charts for the Kubernetes ecosystem). Has a generous free-tier and is also completely free for open-source.
 - [Container Registry Service](https://container-registry.com/) - :yen: Harbor based Container Management Solution as a Service for teams and organizations. Free tier offers 1 GB storage for private repositories.
 - [Cycle.io](https://cycle.io/) - :yen: Bare-metal container hosting.
+- [Depot Registry](https://depot.dev/docs/registry/overview) - :yen: Store, manage, and distribute container images and OCI artifacts in an OCI-compliant registry backed by a global CDN.
 - [DigitalOcean](https://www.digitalocean.com/products/container-registry) - :yen: DigitalOcean Container Registry.
 - [Docker Hub](https://hub.docker.com/) provided by Docker Inc.
 - [Docker Registry v2][distribution] - The Docker toolset to pack, ship, store, and deliver content
