@@ -480,6 +480,7 @@ Self-hosted CI engines, build accelerators, and hosted services that target Dock
 
 ### Development Environment
 
+- [Cleat](https://github.com/cleatdev/cleat) - Runs Claude Code with permissions off in one Docker container per project, keeping the host's SSH keys and credentials out of the container.
 - [coder](https://github.com/coder/coder) - Remote development machines powered by Terraform or Docker.
 - [dde](https://github.com/whatwedo/dde) - Local development environment toolset based on Docker.
 - [DIP](https://github.com/bibendi/dip) - CLI utility for straightforward provisioning and interacting with an application configured by docker-compose.
