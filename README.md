@@ -218,6 +218,7 @@ Signing, attestation, and provenance for container images.
 - [cosign](https://github.com/sigstore/cosign) - Container signing, verification, and transparency log for OCI artifacts.
 - [in-toto](https://github.com/in-toto/in-toto) - Framework for supply chain attestations; underpins SLSA and cosign provenance.
 - [policy-controller](https://github.com/sigstore/policy-controller) - Kubernetes admission controller enforcing cosign signatures on container images.
+- [suppline](https://github.com/daimoniac/suppline) - Gate third-party container images: mirror them into your registry, rescan with Trivy, fail known-exploited CVEs, and sign verdicts Kyverno verifies.
 - [witness](https://github.com/in-toto/witness) - Generate and verify in-toto attestations across the build pipeline.
 
 ## Running Containers
