@@ -153,8 +153,8 @@ Minimal, hardened, or purpose-built container base images.
 
 - [Dockadvisor](https://github.com/deckrun/dockadvisor) - Lightweight Dockerfile linter with 60+ rules, quality scoring, and security checks.
 - [docker-image-size-limit](https://github.com/wemake-services/docker-image-size-limit) - A tool to keep an eye on your docker images size.
+- [droast](https://github.com/immanuwell/dockerfile-roast) - Lints Dockerfiles with 102 rules covering security, CVE scanning (Trivy/Grype), EOL detection, and supply-chain checks.
 - [Hadolint](https://github.com/hadolint/hadolint) - A Dockerfile linter that checks for best practices, common mistakes, and is also able to lint any bash written in `RUN` instructions;.
-- [droast](https://github.com/immanuwell/dockerfile-roast) - Dockerfile linter with 102 rules, CVE scanning via Trivy/Grype, EOL detection, supply-chain checks, and a VS Code extension.
 
 ## Image Lifecycle
 
