@@ -503,7 +503,7 @@ Self-hosted CI engines, build accelerators, and hosted services that target Dock
 - [dgoss](https://github.com/goss-org/goss/tree/master/extras/dgoss) - A fast YAML based tool for validating docker containers.
 - [Kurtosis](https://github.com/kurtosis-tech/kurtosis) - A composable build system for multi-container test environments that provides developers with: a powerful Python-like SDK for environment configuration, a compile-time validator to verify environment behavior & setup, and a runtime for environment execution, monitoring, & debugging capabilities.
 - [Pumba](https://github.com/alexei-led/pumba) - Chaos testing tool for Docker. Can be deployed on kubernetes and CoreOS cluster.
-- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Self-hosted test management platform packaged as a single image (Spring Boot 3 + React 19 + nginx). Collects results from JUnit, Playwright, Cypress, TestNG and Maestro; tracks flaky tests; blocks releases on threshold violations.
+- [Open Quality Hub](https://github.com/saadfikri/OpenQualityHub) - Quality gate and test reporting platform packaged as a single image (Spring Boot 3 + React 19 + nginx). Aggregates CI results from JUnit, Playwright, Cypress, TestNG and Maestro; tracks flaky tests; blocks releases on configurable pass-rate thresholds.
 
 ### Wrappers
 
