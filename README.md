@@ -235,6 +235,7 @@ Signing, attestation, and provenance for container images.
 
 - [CloudSlang](https://github.com/CloudSlang/cloud-slang) - CloudSlang is a workflow engine to create Docker process automation.
 - [docker rollout](https://github.com/Wowu/docker-rollout) - Zero downtime deployment for Docker Compose services.
+- [docker-job-runner-tools](https://github.com/EmbryoSpace/docker-job-runner-tools) - Queue Docker container jobs on one Windows PC, starting each only when its memory limit plus a margin is free.
 - [Kubernetes](https://github.com/kubernetes/kubernetes) - Open source orchestration system for Docker containers by Google.
 - [Mesos](https://github.com/apache/mesos) - Resource/Job scheduler for containers, VM's and physical hosts.
 - [Nebula](https://github.com/nebula-orchestrator) - A Docker orchestration tool designed to manage massive scale distributed clusters.
