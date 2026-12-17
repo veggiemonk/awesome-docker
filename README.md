@@ -304,6 +304,7 @@ Container-aware reverse proxies, ingress, and TLS-terminating front-ends with au
 - [Nginx Proxy Manager](https://github.com/jc21/nginx-proxy-manager) - A beautiful web interface for proxying web based services with SSL.
 - [nginx-proxy][nginxproxy] - Automated nginx proxy for Docker containers using docker-gen.
 - [OpenResty Manager](https://github.com/Safe3/openresty-manager) - The easiest using, powerful and beautiful OpenResty Manager(Nginx Enhanced Version), open source alternative to OpenResty Edge.
+- [ReverseDock](https://github.com/Docker-Hunterpedia/ReverseDock) - Route containers from Docker and Swarm labels (including existing `traefik.*` labels) through a Pingora-based reverse proxy with automatic HTTPS.
 - [Swarm Router](https://github.com/flavioaiello/swarm-router) - A zero config service name based router for docker swarm mode with a fresh and more secure approach.
 - [Træfɪk](https://github.com/containous/traefik) - Automated reverse proxy and load-balancer for Docker, Mesos, Consul, Etcd.
 
