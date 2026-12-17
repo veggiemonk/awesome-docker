@@ -226,6 +226,7 @@ Signing, attestation, and provenance for container images.
 
 - [Composerize](https://github.com/magicmark/composerize) - Convert docker run commands into docker-compose files.
 - [ctk](https://github.com/ctk-hq/ctk) - Visual composer for container based workloads.
+- [Docker Compose Service Dependency Visualizer](https://dockertool.cosmo-wise.com/) - Visualize `docker-compose.yml` service dependencies, startup order, host port conflicts, and `.env` interpolation in the browser, with Mermaid export.
 - [kompose](https://github.com/kubernetes/kompose) - Go from Docker Compose to Kubernetes.
 - [plash](https://github.com/ihucos/plash) - A container run and build engine - runs inside docker.
 - [podman-compose](https://github.com/containers/podman-compose) - A script to run docker-compose.yml using podman.
