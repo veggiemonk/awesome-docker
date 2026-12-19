@@ -544,6 +544,7 @@ Tools and applications that are either installed inside containers or designed t
 - [Docker Training](https://training.mirantis.com) - :yen:
 - [Dockerlings](https://github.com/furkan/dockerlings): Learn docker from inside your terminal, with a modern TUI and bite sized exercises.
 - [Introduction à Docker](https://blog.stephane-robert.info/docs/conteneurs/moteurs-conteneurs/docker/) A dedicated section to master Docker on a French site about DevSecOps: From the basics to best practices, including optimizing, securing your containers...
+- [IT Playbook Docker Deep Dive](https://itplaybook.org/courses/docker-deep-dive/index.html) - :yen: Learn Docker on one host in twelve chapters of text with audio narration, from namespaces and cgroups to images, BuildKit, Compose, networking, storage, registries and security. Chapter 1 is free without an account.
 - [Learn Docker](https://github.com/dwyl/learn-docker): step-by-step tutorial and more resources (video, articles, cheat sheets)
 - [Learn Docker (Visually)](https://pagertree.com/learn/docker/overview) - A beginner-focused high-level overview of all the major components of Docker and how they fit together. Lots of high-quality images, examples, and resources.
 - [Play With Docker](https://training.play-with-docker.com/): PWD is a great way to get started with Docker from beginner to advanced users. Docker runs directly in your browser.
