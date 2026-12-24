@@ -597,6 +597,7 @@ Tools and applications that are either installed inside containers or designed t
 
 - [An Annotated Docker Config for Frontend Web Development](https://nystudio107.com/blog/an-annotated-docker-config-for-frontend-web-development) A local development environment with Docker allows you to shrink-wrap the devops your project needs as config, making onboarding frictionless.
 - [Local Docker DB](https://github.com/alexmacarthur/local-docker-db) a list of docker-compose samples for a lot of databases
+- [Selfhost Recipes](https://selfhostrecipes.com/) - Browse about 600 Docker Compose files for self-hosted apps, with pinned image versions and a CI boot test date on each recipe.
 - [Webstack-micro](https://github.com/ferbs/webstack-micro) Demo web app showing how Docker Compose might be used to set up an API Gateway, centralized authentication, background workers, and WebSockets as containerized services.
 
 ## Good Tips
