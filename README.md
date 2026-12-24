@@ -151,6 +151,7 @@ Minimal, hardened, or purpose-built container base images.
 
 ### Linter
 
+- [compose-sec-lint](https://github.com/dengking-lab/compose-sec-lint) - Lints Dockerfiles and Docker Compose YAML with zero dependencies (no PyYAML) for root execution, exposed 0.0.0.0/[::]: ports, docker.sock mounts, privileged mode, and hardcoded secrets; emits SARIF 2.1.0 and generates hardened starter Compose configs.
 - [Dockadvisor](https://github.com/deckrun/dockadvisor) - Lightweight Dockerfile linter with 60+ rules, quality scoring, and security checks.
 - [docker-image-size-limit](https://github.com/wemake-services/docker-image-size-limit) - A tool to keep an eye on your docker images size.
 - [Hadolint](https://github.com/hadolint/hadolint) - A Dockerfile linter that checks for best practices, common mistakes, and is also able to lint any bash written in `RUN` instructions;.
