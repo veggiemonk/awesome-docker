@@ -577,6 +577,7 @@ Tools and applications that are either installed inside containers or designed t
 - [Docker Blog](https://www.docker.com/blog/) - Regular updates about Docker, the community and tools.
 - [Docker Certification](https://intellipaat.com/docker-training-course/?US) - :yen: Will help you to will Learn Docker containerization, running Docker containers, Image creation, Dockerfile, Docker orchestration, security best practices, and more through hands-on projects and case studies and helps to clear Docker Certified Associate.
 - [Docker dev bookmarks](https://www.codever.dev/search?q=docker) - Use the tag [docker](https://www.codever.dev/bookmarks/t/docker).
+- [Docker in Action Notes](https://subygan.com/tech/practice/docker/docker-in-action/) - Walks through Docker containers, images, volumes, networking, and resource limits as chapter-by-chapter notes on the Docker in Action book.
 - [Docker in Action, Second Edition](https://www.manning.com/books/docker-in-action-second-edition)
 - [Docker in Practice, Second Edition](https://www.manning.com/books/docker-in-practice-second-edition)
 - [Docker packaging guide for Python](https://pythonspeed.com/docker/) - A series of detailed articles on the specifics of Docker packaging for Python.
