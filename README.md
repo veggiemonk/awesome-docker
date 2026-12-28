@@ -233,6 +233,7 @@ Signing, attestation, and provenance for container images.
 
 ### Orchestration
 
+- [Changeover](https://github.com/upWatchly/changeover) - Deploy Docker Compose services behind Traefik without downtime and roll back a group of services to their previous images.
 - [CloudSlang](https://github.com/CloudSlang/cloud-slang) - CloudSlang is a workflow engine to create Docker process automation.
 - [docker rollout](https://github.com/Wowu/docker-rollout) - Zero downtime deployment for Docker Compose services.
 - [Kubernetes](https://github.com/kubernetes/kubernetes) - Open source orchestration system for Docker containers by Google.
