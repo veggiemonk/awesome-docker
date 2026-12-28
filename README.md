@@ -600,6 +600,7 @@ Tools and applications that are either installed inside containers or designed t
 ## Good Tips
 
 - [Docker Caveats](https://docker-saigon.github.io/post/Docker-Caveats/) What You Should Know About Running Docker In Production (written 11 APRIL 2016).
+- [Docker Compose healthcheck for Postgres](https://devtoolhub.com/docker-compose-healthcheck-postgres/) - Shows why `pg_isready` can pass while init scripts are still running, and how `-h localhost` fixes `depends_on: service_healthy`.
 - [Docker Containers on the Desktop](https://blog.jessfraz.com/post/docker-containers-on-the-desktop/)
 - [Docker vs. VMs? Combining Both for Cloud Portability Nirvana](https://www.flexera.com/blog/finops/)
 - [Don't Repeat Yourself with Anchors, Aliases and Extensions in Docker Compose Files](https://medium.com/@kinghuang/docker-compose-anchors-aliases-extensions-a1e4105d70bd)
