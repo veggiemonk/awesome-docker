@@ -224,6 +224,7 @@ Signing, attestation, and provenance for container images.
 
 ### Composition
 
+- [BeforeUp](https://github.com/BreezeDelegate/beforeup) - Shows what `docker compose up` will recreate, why, and what data would be lost or left behind, without changing anything.
 - [Composerize](https://github.com/magicmark/composerize) - Convert docker run commands into docker-compose files.
 - [ctk](https://github.com/ctk-hq/ctk) - Visual composer for container based workloads.
 - [kompose](https://github.com/kubernetes/kompose) - Go from Docker Compose to Kubernetes.
