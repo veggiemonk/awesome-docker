@@ -303,6 +303,7 @@ Container-aware reverse proxies, ingress, and TLS-terminating front-ends with au
 - [mesh-router](https://github.com/Yundera/mesh-router) - Free domain(nsl.sh) provider for Docker containers with automatic HTTPS routing. Uses Wireguard VPN to securely route subdomain requests across networks. Ideal for self-hosted NAS and cloud deployments.
 - [Nginx Proxy Manager](https://github.com/jc21/nginx-proxy-manager) - A beautiful web interface for proxying web based services with SSL.
 - [nginx-proxy][nginxproxy] - Automated nginx proxy for Docker containers using docker-gen.
+- [NoctHost Caddyfile Generator](https://nocthost.com/tools/caddyfile-generator) - Free browser-based reverse-proxy config builder for Docker containers and multi-service stacks with automatic HTTPS and HSTS.
 - [OpenResty Manager](https://github.com/Safe3/openresty-manager) - The easiest using, powerful and beautiful OpenResty Manager(Nginx Enhanced Version), open source alternative to OpenResty Edge.
 - [Swarm Router](https://github.com/flavioaiello/swarm-router) - A zero config service name based router for docker swarm mode with a fresh and more secure approach.
 - [Træfɪk](https://github.com/containous/traefik) - Automated reverse proxy and load-balancer for Docker, Mesos, Consul, Etcd.
