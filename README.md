@@ -224,6 +224,7 @@ Signing, attestation, and provenance for container images.
 
 ### Composition
 
+- [Compose Env Trace](https://github.com/gamail767yo-a11y/compose-env-trace) - Trace Docker Compose environment variables to their source files and detect missing or empty values without printing their contents.
 - [Composerize](https://github.com/magicmark/composerize) - Convert docker run commands into docker-compose files.
 - [ctk](https://github.com/ctk-hq/ctk) - Visual composer for container based workloads.
 - [kompose](https://github.com/kubernetes/kompose) - Go from Docker Compose to Kubernetes.
