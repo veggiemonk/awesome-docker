@@ -604,6 +604,7 @@ Tools and applications that are either installed inside containers or designed t
 - [Docker vs. VMs? Combining Both for Cloud Portability Nirvana](https://www.flexera.com/blog/finops/)
 - [Don't Repeat Yourself with Anchors, Aliases and Extensions in Docker Compose Files](https://medium.com/@kinghuang/docker-compose-anchors-aliases-extensions-a1e4105d70bd)
 - [GUI Apps with Docker](https://fabiorehm.com/blog/2014/09/11/running-gui-apps-with-docker/)
+- [Multi-stage Dockerfile vs separate Dockerfiles](https://devsaas.dev/blog/multi-stage-dockerfile-vs-separate-dockerfiles) Compares when a single multi-stage Dockerfile is the right call and when splitting into separate Dockerfiles per service or team pays off.
 
 ## Raspberry Pi & ARM
 
