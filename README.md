@@ -197,6 +197,7 @@ Daemonless command-line tools for inspecting, copying, and manipulating images i
 - [skopeo](https://github.com/containers/skopeo) - Work with remote image registries: retrieve information, copy images, sign content.
 
 ### Image Scanning & SBOM
+- [BloodVessel](https://github.com/z99wE/BloodVessel) — Native container engine written in Blood: verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, verified rootfs assembly. 0.8 MB static binary, no daemon.
 
 Image vulnerability scanners, SBOM generators, and digest pinning tools. Commercial entries marked `:yen:`.
 
