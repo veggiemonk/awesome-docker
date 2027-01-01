@@ -152,6 +152,7 @@ Minimal, hardened, or purpose-built container base images.
 ### Linter
 
 - [Dockadvisor](https://github.com/deckrun/dockadvisor) - Lightweight Dockerfile linter with 60+ rules, quality scoring, and security checks.
+- [Docker Healthcheck Checker](https://heartbell.dev/docker-healthcheck) - Checks a Dockerfile `HEALTHCHECK` or a Compose `healthcheck` block for common mistakes (curl or wget missing from the image, `CMD` vs `CMD-SHELL`, `$$` escaping, `start_period`) and shows both forms; runs in the browser.
 - [docker-image-size-limit](https://github.com/wemake-services/docker-image-size-limit) - A tool to keep an eye on your docker images size.
 - [Hadolint](https://github.com/hadolint/hadolint) - A Dockerfile linter that checks for best practices, common mistakes, and is also able to lint any bash written in `RUN` instructions;.
 
