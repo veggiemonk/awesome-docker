@@ -297,7 +297,7 @@ Container-aware reverse proxies, ingress, and TLS-terminating front-ends with au
 - [BunkerWeb](https://github.com/bunkerity/bunkerweb) - Open-source and next-gen Web Application Firewall (WAF).
 - [caddy-docker-proxy](https://github.com/lucaslorentz/caddy-docker-proxy) - Caddy-based reverse proxy, configured with service or container labels.
 - [caddy-docker-upstreams](https://github.com/invzhi/caddy-docker-upstreams) - Docker upstreams module for Caddy, configured with container labels.
-- [Charon](https://github.com/Wikid82/Charon) - Discover Docker containers automatically and manage Caddy-based reverse proxies with automatic HTTPS, WAF, and CrowdSec IDS through a web UI.
+- [Charon](https://github.com/StyxWorks/charon) - Discover Docker containers automatically and manage Caddy-based reverse proxies with automatic HTTPS, WAF, and CrowdSec IDS through a web UI.
 - [Docker Dnsmasq Updater](https://github.com/moonbuggy/docker-dnsmasq-updater) - Update a remote dnsmasq server with Docker container hostnames.
 - [docker-flow-proxy](https://github.com/docker-flow/docker-flow-proxy) - Reconfigures proxy every time a new service is deployed, or when a service is scaled.
 - [Let's Encrypt Nginx-proxy Companion](https://github.com/nginx-proxy/docker-letsencrypt-nginx-proxy-companion) - A lightweight companion container for the nginx-proxy. It allow the creation/renewal of Let's Encrypt certificates automatically.
